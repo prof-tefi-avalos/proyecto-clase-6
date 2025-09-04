@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1, 
+    "nombre": "Aparador",
+    "descripcion": "Aparador de living",
+    "precio": 4500,
+    "imagen": "https://piaachigaritba.github.io/img_muebleria/img/Aparador%20Uspallata.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Mesa de Comedor",
+    "descripcion": "Mesa para 6 personas",
+    "precio": 12000,
+    "imagen": "https://piaachigaritba.github.io/img_muebleria/img/Mesa%20Comedor%20Pampa.png"
+  },
+    {
+      "id": 3,
+    "nombre": "Sofá Patagonia",
+    "descripcion": "sofá 3 cuerpos",
+    "precio": 12000,
+    "imagen": "https://piaachigaritba.github.io/img_muebleria/img/Sof%C3%A1%20Patagonia.png"
+  }
+]
